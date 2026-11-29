@@ -1,5 +1,5 @@
-body {
-background-color: red;
+<body>
+{background-color: red;
 border: 2px solid red;
 border-right: 16px;
 font-family: Sans-Serif:;
@@ -40,3 +40,4 @@ table {font-size: 70%;border-collapse:collapse; width: 100%;}
 th, td {border:10px solid black;padding:8px;text-align:left;}
 th {background-color:#FCAB68;}
 td {background-color:#BA99C0;}
+</body>
